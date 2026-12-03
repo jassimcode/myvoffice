@@ -57,7 +57,10 @@ Source: shop POS product list (Dec 2026). Only use the prices below. Never menti
 | Package | Price |
 |---|---|
 | Groom package | 200 / 300 / 500 |
-(Contents per package: [NEEDS INPUT])
+- Packages are flexible: the higher the price, the more services included.
+- The 500 package includes hair treatment (keratin protein) and hair colouring.
+- Exact contents of the 200 and 300 packages: [NEEDS INPUT] — in posts, say "packages from 200 SAR,
+  tailored to the groom" and invite customers to ask on WhatsApp.
 
 ### Standing offers — العروض الدائمة
 | Offer | Price | Includes |
@@ -110,7 +113,8 @@ if something is missing here, write [NEEDS INPUT].)
 1. Book online in seconds via WhatsApp — no waiting.
 2. Flexible appointment times.
 3. Professional barbers who care about every detail — حلاقين محترفين يهتمون بأدق التفاصيل.
-4. Loyalty program — regular customers are rewarded (برنامج ولاء). Details: [NEEDS INPUT — how it works].
+4. Loyalty program: 10% cashback on every visit — برنامج ولاء: استرداد نقدي ١٠٪ على كل زيارة.
+   (Use exactly "10% cashback". Do not invent extra rules — e.g. expiry, minimum spend — write [NEEDS INPUT] if needed.)
 5. Good prices, great value — أسعار مناسبة وقيمة تستاهل.
 
 ## Channels
