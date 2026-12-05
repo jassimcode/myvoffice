@@ -67,8 +67,16 @@ Source: shop POS product list (Dec 2026). Only use the prices below. Never menti
 |---|---|---|
 | Offer 90 — عرض 90 | 90 | haircut, beard, skin cleaning, hair wash |
 | Offer 140 — عرض 140 | 140 | haircut, beard, skin cleaning, oil bath, hair wash, blow-dry |
-| Friday offer — عرض الجمعة | 45 | haircut, beard, face scrub (Fridays only) |
+| Sunday & Monday offer — عرض الأحد والاثنين | 45 | haircut, beard shave, facial cleansing (Sundays and Mondays only) |
 | Protein offer — short / medium / long | 150 / 200 / 300 | keratin protein at offer price |
+
+### Hair system (French mesh) — نظام الشعر (فرنش ميش)
+- Non-surgical hair replacement for men with hair loss or thinning, using a French mesh base.
+- Serving customers from Dammam, Al Khobar, Jubail and Qatif (الدمام، الخبر، الجبيل، القطيف).
+- Price, what's included and maintenance visits: [NEEDS INPUT] — in posts, invite customers to ask
+  on WhatsApp for a private consultation instead of quoting a price.
+- Treat this topic with discretion: never show or name customers without written permission,
+  and never mock baldness or hair loss.
 
 ### Seasonal offers (past — reuse ONLY if the owner approves)
 - National Day offer — عرض اليوم الوطني: 64
@@ -100,7 +108,9 @@ Source: shop POS product list (Dec 2026). Only use the prices below. Never menti
 if something is missing here, write [NEEDS INPUT].)
 
 ## Audience
-- Men aged 15–50 living or working near the shop.
+- Men aged 15–50 living or working near the shop (Dammam — Abdullah Fouad and nearby districts).
+- Hair system (French mesh): men with hair loss or thinning across the Eastern Province —
+  Dammam, Al Khobar, Jubail and Qatif.
 - Main goal: win NEW nearby customers and bring past customers back.
 
 ## Tone of voice
@@ -116,6 +126,8 @@ if something is missing here, write [NEEDS INPUT].)
 4. Loyalty program: 10% cashback on every visit — برنامج ولاء: استرداد نقدي ١٠٪ على كل زيارة.
    (Use exactly "10% cashback". Do not invent extra rules — e.g. expiry, minimum spend — write [NEEDS INPUT] if needed.)
 5. Good prices, great value — أسعار مناسبة وقيمة تستاهل.
+6. Hair system (French mesh) for men in Dammam, Al Khobar, Jubail and Qatif — natural look,
+   private consultation — نظام شعر فرنش ميش لأهل الدمام والخبر والجبيل والقطيف، بمظهر طبيعي واستشارة خاصة.
 
 ## Channels
 - Instagram: @hairhunter.sa — https://instagram.com/hairhunter.sa
