@@ -20,4 +20,4 @@ Launch and promote online booking (whatsapp.hairhunter.sa), gain new nearby cust
 - Views, shares and saves per video (which ideas work best)
 
 ## Budget
-- Paid ads budget: [FILL IN, or "none for now"]
+- Paid ads budget:1000 sar

@@ -6,7 +6,7 @@ Paste everything below to Michael.
 Michael, before starting, read brand.md, goals.md and CLAUDE.md in this project.
 
 ## The mission
-Run a 2-week campaign from Saturday 6 Dec to Friday 19 Dec 2026. It has three goals:
+Run a 2-week campaign from Saturday 13 Dec to  26 Dec 2026. It has three goals:
 1. Tell customers that Hair Hunter now takes online booking via WhatsApp: https://whatsapp.hairhunter.sa
 2. Bring in new customers from Dammam, especially Abdullah Fouad district and the areas nearby.
 3. Promote our hair system (French mesh) service to men with hair loss in Dammam, Al Khobar, Jubail and Qatif, and get them to request a private consultation on WhatsApp.
@@ -31,7 +31,7 @@ Run a 2-week campaign from Saturday 6 Dec to Friday 19 Dec 2026. It has three go
 - Growth target: increase followers on Instagram, TikTok and Snapchat.
 
 ### 2. Content Creator — short videos
-- Create 14 daily video ideas (one per day, 6–19 Dec) in `drafts/content/2026-12-video-ideas.md`, following your brief in agents/06-content-creator.md.
+- Create 14 daily video ideas (one per day,13–26 Dec) in `drafts/content/2026-12-video-ideas.md`, following your brief in agents/06-content-creator.md.
 - Rotate the content pillars: transformations, satisfying process, hair system, tips, offers, team, trends.
 - Include 2 series ideas that make people follow for the next part, and 1 giveaway idea for my approval.
 - Plan 2 batch-filming sessions per week so barbers can film 3–4 videos at once.

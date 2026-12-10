@@ -5,7 +5,9 @@ Hair Hunter is a men's barbershop. Website: https://hairhunter.sa
 Online booking via WhatsApp: https://whatsapp.hairhunter.sa
 
 ## Location
-- City / district: Dammam — Abdullah Fouad district (الدمام — حي عبدالله فؤاد)
+- City / district: Dammam — Al Shifa district, also known as Abdullah Fouad (الدمام — حي الشفا / عبدالله فؤاد).
+  Both names are used for the same area (it was renamed and later changed back). Google Maps lists us as Al Shifa,
+  Ali bin Abi Talib St. In posts write: «الدمام – حي الشفا (عبدالله فؤاد)» / "Dammam – Al Shifa (Abdullah Fouad)".
 - Google Maps link: https://maps.app.goo.gl/FHTFPvbiDSXVX9Yt7
 - Opening hours:
   - Saturday–Thursday: 9:00 am – 1:00 am (السبت – الخميس: ٩ صباحاً – ١ بعد منتصف الليل)
@@ -78,8 +80,15 @@ Source: shop POS product list (Dec 2026). Only use the prices below. Never menti
 - Treat this topic with discretion: never show or name customers without written permission,
   and never mock baldness or hair loss.
 
+### Full care package — باقة العناية الكاملة (64 SAR) — standing offer, kept by the owner (6 Dec 2026)
+- Price: 64 SAR. Also shown on hairhunter.sa.
+- Includes: [NEEDS INPUT — owner to confirm the services]. Until confirmed, do not list what it includes in posts.
+
+### Discontinued — never use (owner decision, 6 Dec 2026)
+- "Complete care offer" 94 SAR (old website offer) — removed.
+- Groom package 400 SAR (old website price) — removed. Groom packages are 200 / 300 / 500 only.
+
 ### Seasonal offers (past — reuse ONLY if the owner approves)
-- National Day offer — عرض اليوم الوطني: 64
 - Founding Day offers — عروض يوم التأسيس: 55 / 80 / 222
 - Ramadan offer — عرض رمضان: 45
 - Shop anniversary offer — عرض احتفال سنة: 90 (oil bath 70 + skin cleaning 100 + haircut & beard)
@@ -102,13 +111,13 @@ Source: shop POS product list (Dec 2026). Only use the prices below. Never menti
 | Tissue pack (800) | شدة مناديل | 55 |
 
 ### Booking
-- Online booking via WhatsApp (AI assistant): booking fee 3 SAR — رسوم حجز ٣ ريال.
+- Online booking via WhatsApp (AI assistant): no booking fee, الحجز بدون رسوم. (3 SAR fee cancelled by the owner 5 Dec 2026; never mention a booking fee.)
 
 (Do not promote internal POS items such as tips or coupons. Never invent prices or services —
 if something is missing here, write [NEEDS INPUT].)
 
 ## Audience
-- Men aged 15–50 living or working near the shop (Dammam — Abdullah Fouad and nearby districts).
+- Men aged 15–50 living or working near the shop (Dammam — Al Shifa / Abdullah Fouad and nearby districts).
 - Hair system (French mesh): men with hair loss or thinning across the Eastern Province —
   Dammam, Al Khobar, Jubail and Qatif.
 - Main goal: win NEW nearby customers and bring past customers back.
